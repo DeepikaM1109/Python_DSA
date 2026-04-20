@@ -1,0 +1,13 @@
+bs=int(input("Enter basic salary : "))
+HRA=(bs*20)/100
+DA=(bs*50)/100
+PF=(bs*12)/100
+GS=bs+HRA+DA
+TAX=(GS*10)/100
+print("HRA=",HRA)
+print("DA=",DA)
+print("GROSS=",GS)
+print("PF=",PF)
+print("TAX=",TAX)
+print("Total deductions=",PF+TAX)
+print("Net Salary =",GS-(PF+TAX))
